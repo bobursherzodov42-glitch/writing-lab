@@ -1,0 +1,25 @@
+# Free preview: SQLite is temporary and resets when Render restarts the service.
+# No paid disk, paid database or AI provider is provisioned by this Blueprint.
+services:
+  - type: web
+    name: writing-lab-preview
+    runtime: node
+    plan: free
+    buildCommand: node --check server.mjs
+    startCommand: node server.mjs
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.22.1
+      - key: NODE_ENV
+        value: production
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: ALLOW_LOCAL_EMAIL
+        value: "false"
+      - key: AI_PROVIDER
+        value: demo
+      - key: DATABASE_PATH
+        value: /tmp/writing-lab/writing-lab.sqlite
+      - key: STORAGE_MODE
+        value: ephemeral
