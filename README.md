@@ -1,5 +1,7 @@
 # Writing Lab
 
+Live preview: https://writing-lab.onrender.com/
+
 The complete Writing Lab Node/SQLite app, published as a self-contained Render release. It includes all 34 practice directions, 127 task variants and the selected Editorial Academy interface.
 
 ## Run
@@ -15,5 +17,7 @@ The included render.yaml selects Free compute and the free checklist provider. B
 ## Source and rebuild
 
 Writing-Lab-MVP.zip contains the complete editable source, tests and project documentation. Extract it, run `npm ci`, `npm run build`, then `node scripts/build-render-bundle.mjs /absolute/release/directory`. The packager bundles the actual production server and built assets using esbuild; it does not substitute a static mock. No user database, account session or private environment file is included.
+
+Academic brown noise is available in the Writing Studio and sidebar, with Play/Pause and remembered volume. Playback never starts automatically. The audio is generated in the browser without an external audio service.
 
 AI_PROVIDER=demo makes no AI API calls and produces no official exam scores. Email delivery requires a separately configured operator adapter.
