@@ -2,7 +2,7 @@
 
 Live preview: https://writing-lab.onrender.com/
 
-The complete Writing Lab Node/SQLite app, published as a self-contained Render release. It includes all 34 practice directions, 127 task variants and the selected Editorial Academy interface.
+The complete Writing Lab Node/SQLite app, published as a self-contained Render release. It includes seven personal and application essay types and the selected Editorial Academy interface.
 
 ## Run
 
